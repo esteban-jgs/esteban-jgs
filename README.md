@@ -20,8 +20,9 @@ Years of tutoring programming at university also taught me how to break down mes
 
 ### `~/recent`
 
-Just wrapped up my R&D internship at **Argana** (Jul - Nov 2026), working on a modular enterprise ERP (TypeScript, NestJS, Drizzle, PostgreSQL, Redis, MongoDB):
+Just wrapped up my R&D internship at **Argana** (Jul - Nov 2026), working on a multi-tenant e-invoicing backend and a modular enterprise ERP (TypeScript, NestJS, Drizzle, PostgreSQL, Redis, MongoDB, Terraform):
 
+- Audited and hardened the e-invoicing backend: PostgreSQL row-level security, XAdES-XL validation, SSRF/XXE mitigation, Redis rate limiting, and perimeter lockdown with Terraform and a WAF.
 - Audited the ERP core (kernel + Outbox event bus) in two rounds and fixed critical session, permission, and duplicate-payment bugs.
 - Repaired a CI pipeline that was letting broken changes pass, turned architecture rules into automated checks (down to 0 findings), and made E2E tests required before merging.
 - Built bulk billing, collections, and cashier features using AI-assisted workflows (Claude Code) under TDD, based on legal and accounting specs.
@@ -40,7 +41,7 @@ Currently open to **Backend / Software Developer** roles.
 </p>
 
 <sub>
-<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · Vitest · Testcontainers · TDD · Scrum
+<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · Vitest · Testcontainers · TDD · Scrum · Terraform · Wazuh · Networking (basics)
 </sub>
 
 ### `~/projects`
