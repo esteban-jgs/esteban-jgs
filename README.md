@@ -35,19 +35,20 @@ Currently open to **Backend / Software Developer** roles.
 <p>
   <img src="https://skillicons.dev/icons?i=java,ts,cs,python,cpp" height="34" alt="Languages" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=spring,nestjs,postgres,redis,mongodb" height="34" alt="Backend and Data" />
+  <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,postgres,redis,mongodb" height="34" alt="Backend and Data" />
   <br/>
   <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git" height="34" alt="Infra and Tooling" />
 </p>
 
 <sub>
-<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · Vitest · Testcontainers · TDD · Scrum · Terraform · Wazuh · Networking (basics)
+<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · SQLAlchemy · Vitest · Testcontainers · TDD · Scrum · Terraform · Wazuh · Networking (basics)
 </sub>
 
 ### `~/projects`
 
 | Project | Stack | What I built |
 |:--|:--|:--|
+| **[ArtísTica](https://github.com/esteban-jgs/artistica-app)** | Python 3.12 · FastAPI · PostgreSQL · Docker | Platform to commission art with protected payments (team of 2): built the backend, with an order state machine, deposits and refunds over a payment gateway, a job queue, and 878 tests on GitHub Actions. |
 | **[UTEMP API](https://github.com/esteban-jgs/utemp-api)** | Java 21 · Spring Boot 3 · PostgreSQL · Docker | Academic REST API (team of 3): JWT + refresh tokens, role/ownership access control, async grading, Flyway migrations, Testcontainers, and GitHub Actions CI. |
 | **[KaizenLang](https://github.com/esteban-jgs/kaizen-project)** ([live demo](https://kaizen-project-xi.vercel.app)) | C# · .NET 9 · Blazor WebAssembly | Educational language (team of 2) with a full compiler front end (lexer, parser, semantic analysis), interpreter, custom WinForms IDE, and a web playground. |
 | **[Invictus Kids](https://invictuskids.com)** | NestJS · Prisma · PostgreSQL | Production daycare platform (team of 20): built the backend base for the admin module and coordinated Prisma schema changes with the team. |
