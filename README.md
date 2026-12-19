@@ -41,14 +41,13 @@ Currently open to **Backend / Software Developer** roles.
 </p>
 
 <sub>
-<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · SvelteKit · Vitest · Playwright · Testcontainers · TDD · Scrum · Terraform · Wazuh · Networking (basics)
+<strong>Also work with:</strong> Oracle (PL/SQL) · REST & SOAP APIs · JWT · Drizzle · Prisma · Flyway · Vitest · Testcontainers · TDD · Scrum · Terraform · Wazuh · Networking (basics)
 </sub>
 
 ### `~/projects`
 
 | Project | Stack | What I built |
 |:--|:--|:--|
-| **[Ortiiz Moda Studio](https://github.com/Allan2612/ortiiz-moda)** ([live site](https://ortiiz.com)) | SvelteKit · TypeScript · SQLite · Docker | Online clothing catalog for a real client, in production (team of 2): built a good part of the owner's admin panel (promotions, pagination, printable labels, desktop layout) with Playwright E2E tests. |
 | **[UTEMP API](https://github.com/esteban-jgs/utemp-api)** | Java 21 · Spring Boot 3 · PostgreSQL · Docker | Academic REST API (team of 3): JWT + refresh tokens, role/ownership access control, async grading, Flyway migrations, Testcontainers, and GitHub Actions CI. |
 | **[KaizenLang](https://github.com/esteban-jgs/kaizen-project)** ([live demo](https://kaizen-project-xi.vercel.app)) | C# · .NET 9 · Blazor WebAssembly | Educational language (team of 2) with a full compiler front end (lexer, parser, semantic analysis), interpreter, custom WinForms IDE, and a web playground. |
 | **[Invictus Kids](https://invictuskids.com)** | NestJS · Prisma · PostgreSQL | Production daycare platform (team of 20): built the backend base for the admin module and coordinated Prisma schema changes with the team. |
